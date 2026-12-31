@@ -40,7 +40,7 @@ jobs:
       - name: Install OpenSSL + Catch2
         shell: pwsh
         run: |
-          & "$env:VCPKG_INSTALLATION_ROOT\vcpkg.exe" install openssl catch2 --triplet x64-windows
+          & "$env:VCPKG_INSTALLATION_ROOT\vcpkg.exe" install openssl catch2 --triplet x64-windows --x-manifest-root="$env:TEMP"
 
       - uses: ilammy/msvc-dev-cmd@v1
 
